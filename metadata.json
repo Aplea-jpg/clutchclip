@@ -1,0 +1,6 @@
+{
+  "name": "ClutchClip",
+  "description": "Floating gaming clip recorder with a continuous rolling screen and audio buffer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

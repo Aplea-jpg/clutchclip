@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">ClutchClip</string>
+    <string name="app_tagline">Rolling Highlight Recorder</string>
+
+    <!-- Notification & Service -->
+    <string name="notification_channel_name">Clip Recorder Overlay</string>
+    <string name="notification_channel_desc">Keeps the rolling gaming buffer and floating capture button active.</string>
+    <string name="notification_title_buffering">ClutchClip Buffer Active</string>
+    <string name="notification_text_buffering">Rolling %1$ds buffer ready • Tap Save Clip anytime</string>
+    <string name="notification_action_save">Save Clip</string>
+    <string name="notification_action_stop">Stop Overlay</string>
+
+    <!-- Overlay Messages & Accessibility -->
+    <string name="cd_floating_clip_button">Save last %1$d seconds clip</string>
+    <string name="cd_dismiss_zone">Drag here to stop overlay</string>
+    <string name="toast_clip_saved">Saved %1$ds clip to Movies/GameClips</string>
+    <string name="toast_clip_saving">Saving highlight clip…</string>
+    <string name="toast_clip_error">Buffer warming up — try again in a second</string>
+    <string name="toast_overlay_stopped">ClutchClip overlay stopped</string>
+
+    <!-- Dashboard UI -->
+    <string name="status_buffering">BUFFERING • %1$ds</string>
+    <string name="status_saving">SAVING CLIP…</string>
+    <string name="status_standby">STANDBY</string>
+    <string name="action_start_overlay">Start Overlay</string>
+    <string name="action_stop_overlay">Stop Overlay</string>
+    <string name="action_save_now">Save Clip Now</string>
+    <string name="action_grant">Enable</string>
+
+    <!-- Permissions -->
+    <string name="perm_section_title">Permissions &amp; Capture Access</string>
+    <string name="perm_overlay_title">Display Over Other Apps</string>
+    <string name="perm_overlay_desc">Required to float the one-tap clip button above your games</string>
+    <string name="perm_audio_title">Audio &amp; Game Capture</string>
+    <string name="perm_audio_desc">Allows recording internal game audio and mic commentary</string>
+    <string name="perm_notif_title">Status Notifications</string>
+    <string name="perm_notif_desc">Keeps the background buffer alive with quick Save &amp; Stop actions</string>
+
+    <!-- Settings -->
+    <string name="settings_duration_title">Rolling Buffer Length</string>
+    <string name="settings_quality_title">Video Quality &amp; Frame Rate</string>
+    <string name="settings_audio_title">Audio Mix</string>
+
+    <!-- Library -->
+    <string name="clips_section_title">Saved Clips</string>
+    <string name="clips_folder_badge">Movies/GameClips</string>
+    <string name="clips_empty_title">No Highlights Captured Yet</string>
+    <string name="clips_empty_body">Start the floating overlay, launch any game, and tap the glowing clip button to save the last %1$d seconds.</string>
+    <string name="cd_play_clip">Play clip</string>
+    <string name="cd_share_clip">Share clip</string>
+    <string name="cd_delete_clip">Delete clip</string>
+    <string name="cd_close_player">Close player</string>
+    <string name="delete_dialog_title">Delete Clip?</string>
+    <string name="delete_dialog_body">Remove %1$s from Movies/GameClips?</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+</resources>

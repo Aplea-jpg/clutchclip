@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/overlay_root"
+    android:layout_width="72dp"
+    android:layout_height="72dp"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Expanding pulse ring shown briefly when a clip is saved -->
+    <View
+        android:id="@+id/overlay_pulse_ring"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center"
+        android:alpha="0"
+        android:background="@drawable/bg_overlay_pulse_ring" />
+
+    <!-- Semi-transparent circular floating capture button -->
+    <FrameLayout
+        android:id="@+id/overlay_button_container"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="center"
+        android:alpha="0.88"
+        android:background="@drawable/bg_overlay_button"
+        android:clickable="false"
+        android:elevation="8dp"
+        android:focusable="false">
+
+        <ImageView
+            android:id="@+id/overlay_icon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="center"
+            android:contentDescription="@string/action_save_now"
+            android:src="@drawable/ic_clip_capture" />
+
+        <!-- Subtle live buffer indicator dot -->
+        <View
+            android:id="@+id/overlay_live_dot"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_gravity="top|end"
+            android:layout_marginTop="6dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/bg_dismiss_zone_active" />
+    </FrameLayout>
+
+</FrameLayout>
